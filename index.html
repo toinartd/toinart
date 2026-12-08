@@ -102,7 +102,7 @@
         "@id": "https://toinartd.github.io/toinart/#website",
         "url": "https://toinartd.github.io/toinart/",
         "name": "Toinart — Official Artist Website",
-        "inLanguage": ["ru", "en"],
+        "inLanguage": ["ru", "en", "kk"],
         "about": {
           "@id": "https://toinartd.github.io/toinart/#artist"
         }
@@ -648,6 +648,7 @@
         <div class="lang-switch" aria-label="Language switcher">
           <button class="lang-btn active" id="btn-ru" onclick="setLang('ru')">RU</button>
           <button class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
+          <button class="lang-btn" id="btn-kk" onclick="setLang('kk')">KZ</button>
         </div>
       </div>
     </div>
@@ -856,6 +857,11 @@
             <div class="press-outlet">Ulysmedia.kz · 26.06.2026 · Публикация</div>
             <div class="press-title">Toinart: как музыкант из Казахстана создал мировой тренд в TikTok и меняет индустрию с помощью ИИ →</div>
           </a>
+
+          <a class="press-item" href="https://naizanews.kz/news/1705-ot-mirovyh-trendov-v-tiktok-do-sobstvennogo-zvuka-kak-bloger-i-muzykant-dmitriy-pak-toinart-sozdaet-novyy-pop-kontsept" target="_blank" rel="noopener">
+            <div class="press-outlet">Naizanews.kz · 26.06.2026 · Публикация</div>
+            <div class="press-title">От мировых трендов в TikTok до собственного звука: как блогер и музыкант Дмитрий Пак (Toinart) создаёт новый поп-концепт →</div>
+          </a>
         </div>
       </div>
     </div>
@@ -1011,6 +1017,47 @@
         copyBtn: "Copy Email",
         copiedBtn: "Copied!"
       }
+      },
+      kk: {
+        navMusic: "Музыка",
+        navBio: "Өмірбаян",
+        navPress: "Баспасөз",
+        navContact: "Байланыс",
+        heroBadge: "Астана · ICONIC AWARDS 2026 номинанты (Жылдың AI әртісі)",
+        heroRole: "Дмитрий Пак — Музыкант, AI-продюсер және визуалды креатор",
+        heroDesc: "Альтернативті поп, электронды музыка және генеративті ЖИ технологиялары тоғысында жұмыс істейтін тәуелсіз әртіс. Лейблсіз және жарнамалық бюджетсіз TikTok-та миллиондаған қаралым жинаған халықаралық тренд авторы.",
+        heroContact: "Байланысу",
+        musicKicker: "Дискография",
+        musicTitle: "Таңдаулы релиздер",
+        allReleases: "Spotify-дағы барлық тректер →",
+        stayMeta: "7 трек · CANDY, CROWN, DREAM, STARDUST",
+        epMeta: "Альтернативті поп / Электроника",
+        singleMeta: "2026 жылғы сингл",
+        dblMeta: "Стримингтердегі алғашқы сингл",
+        bioKicker: "Тарихы мен тәсілі",
+        bioTitle: "Өмірбаян",
+        bioP1: "<strong>Toinart</strong> (шын есімі — <strong>Дмитрий Пак</strong>, 2003 жылғы 28 желтоқсанда Ташкентте дүниеге келген) — Астана қаласында тұрып, еңбек ететін тәуелсіз музыкант, ән авторы, AI-продюсер және визуалды креатор.",
+        bioP2: "Өз шығармашылығында альтернативті поп, инди-поп және электронды музыканы генеративті жасанды интеллект құралдарымен ұштастырады — мағынаны, драматургияны және соңғы продакшнды толық авторлық бақылауда ұстай отырып, ЖИ-ді дыбыстық текстуралар мен аранжировкаға арналған техникалық ассистент ретінде қолданады.",
+        bioP3: "2026 жылдың жазында Toinart Билли Айлиштің «Ocean Eyes» ремиксіне TikTok-та вирустық визуалды тренд бастап, халықаралық танымалдылыққа ие болды. Бейнероликтер Еуропа, Азия және Солтүстік Америкада лейбл мен маркетингтік бюджетсіз миллиондаған қаралым жинады.",
+        factNameLbl: "Толық аты-жөні",
+        factNameVal: "Дмитрий Пак (Dmitriy Pak)",
+        factLocLbl: "Орналасуы",
+        factLocVal: "Астана, Қазақстан",
+        factBornLbl: "Туған күні мен жері",
+        factBornVal: "28.12.2003 · Ташкент",
+        factGenreLbl: "Жанрлар",
+        factAwardLbl: "Марапаттар мен номинациялар",
+        factAwardVal: "ICONIC AWARDS 2026 — «Жылдың AI әртісі» номинанты",
+        pressKicker: "БАҚ және жарияланымдар",
+        pressTitle: "Toinart туралы баспасөз",
+        awardCardTitle: "ICONIC AWARDS 2026 сыйлығының «Жылдың AI әртісі» номинациясы (Қазақстан) →",
+        linksKicker: "Ресми платформалар",
+        linksTitle: "Стримингтер, әлеуметтік желілер және білім базалары",
+        contactTitle: "Букинг, коллаборация және баспасөз",
+        contactDesc: "Коммерциялық жобалар, жарнама, сұхбаттар және музыкалық продакшн бойынша:",
+        copyBtn: "Поштаны көшіру",
+        copiedBtn: "Көшірілді!"
+      }
     };
 
     let currentLang = "ru";
@@ -1020,6 +1067,7 @@
       document.documentElement.lang = lang;
       document.getElementById("btn-ru").classList.toggle("active", lang === "ru");
       document.getElementById("btn-en").classList.toggle("active", lang === "en");
+      document.getElementById("btn-kk").classList.toggle("active", lang === "kk");
 
       document.querySelectorAll("[data-i18n]").forEach(el => {
         const key = el.getAttribute("data-i18n");
