@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toinart (Дмитрий Пак) — Official Artist Website</title>
+  <meta name="description" content="Toinart (Дмитрий Пак) — независимый музыкант, автор песен, ИИ-продюсер и визуальный креатор из Астаны. Слушать релизы на Spotify и Apple Music, биография, пресса и контакты.">
+  <meta name="keywords" content="Toinart, Дмитрий Пак, Dmitriy Pak, музыкант Астана, ИИ-продюсер, AI music producer, Kazakhstan artist, STAY, Exit Strategy">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://toinartd.github.io/toinart/">
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Toinart — Independent Musician &amp; AI Music Producer">
+  <meta property="og:description" content="Дмитрий Пак (Toinart) — музыкант, автор песен и ИИ-продюсер из Астаны. Релизы, биография, пресса и букинг.">
+  <meta property="og:url" content="https://toinartd.github.io/toinart/">
+  <meta property="og:image" content="https://toinartd.github.io/toinart/hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Toinart — Official Artist Website">
+  <meta name="twitter:description" content="Kazakhstani independent musician, AI music producer &amp; visual creator based in Astana.">
+  <meta name="twitter:image" content="https://toinartd.github.io/toinart/hero.jpg">
+
+  <!-- Schema.org JSON-LD for Google Knowledge Graph -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://toinartd.github.io/toinart/#artist",
+        "name": "Toinart",
+        "alternateName": [
+          "Dmitriy Pak",
+          "Dmitry Pak",
+          "Дмитрий Пак"
+        ],
+        "description": "Kazakhstani independent musician, songwriter, AI music producer, and visual creator based in Astana.",
+        "url": "https://toinartd.github.io/toinart/",
+        "image": "https://toinartd.github.io/toinart/hero.jpg",
+        "email": "mailto:toinart@mail.ru",
+        "birthDate": "2003-12-28",
+        "birthPlace": {
+          "@type": "Place",
+          "name": "Tashkent, Uzbekistan"
+        },
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Astana, Kazakhstan"
+        },
+        "nationality": {
+          "@type": "Country",
+          "name": "Kazakhstan"
+        },
+        "jobTitle": [
+          "Musician",
+          "AI Music Producer",
+          "Songwriter",
+          "Visual Creator"
+        ],
+        "award": "Nominee — AI Artist of the Year, ICONIC AWARDS 2026",
+        "genre": [
+          "Alternative pop",
+          "Electronic music",
+          "Indie pop",
+          "Pop"
+        ],
+        "sameAs": [
+          "https://www.wikidata.org/wiki/Q142423702",
+          "https://musicbrainz.org/artist/ab9bd219-7d43-440e-b947-238aa17d647e",
+          "https://open.spotify.com/artist/2B1324M9tEvtYCWJmhdVB6",
+          "https://music.apple.com/us/artist/toinart/1743501784",
+          "https://www.youtube.com/channel/UC0scmAPQNmuyyqUcNSrdXGw",
+          "https://music.yandex.kz/artist/22106780",
+          "https://www.instagram.com/toinartt/",
+          "https://www.tiktok.com/@toinart",
+          "https://theiconicawards.com/award/53"
+        ]
+      },
+      {
+        "@type": "MusicAlbum",
+        "name": "STAY",
+        "datePublished": "2026-07-09",
+        "numTracks": 7,
+        "byArtist": {
+          "@id": "https://toinartd.github.io/toinart/#artist"
+        },
+        "url": "https://music.apple.com/us/album/stay/6789375847"
+      },
+      {
+        "@type": "MusicAlbum",
+        "name": "Exit Strategy",
+        "albumReleaseType": "EPRelease",
+        "datePublished": "2026",
+        "byArtist": {
+          "@id": "https://toinartd.github.io/toinart/#artist"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://toinartd.github.io/toinart/#website",
+        "url": "https://toinartd.github.io/toinart/",
+        "name": "Toinart — Official Artist Website",
+        "inLanguage": ["ru", "en"],
+        "about": {
+          "@id": "https://toinartd.github.io/toinart/#artist"
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #08090c;
+      --surface: #111319;
+      --surface-2: #171a23;
+      --border: rgba(255, 255, 255, 0.09);
+      --border-hover: rgba(255, 255, 255, 0.25);
+      --text: #f5f6f8;
+      --muted: #9ca3af;
+      --accent: #ffffff;
+      --pill: rgba(255, 255, 255, 0.07);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Helvetica Neue", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Navigation */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(8, 9, 12, 0.85);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+    }
+
+    .brand {
+      font-weight: 800;
+      font-size: 18px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+    }
+
+    .lang-btn {
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .lang-btn.active {
+      background: var(--text);
+      color: var(--bg);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 72px 0 64px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      background: var(--pill);
+      border: 1px solid var(--border);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+    }
+
+    .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #22c55e;
+    }
+
+    h1 {
+      font-size: clamp(44px, 7vw, 76px);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.02;
+      margin-bottom: 16px;
+    }
+
+    .hero-role {
+      font-size: 18px;
+      color: #d1d5db;
+      font-weight: 500;
+      margin-bottom: 18px;
+    }
+
+    .hero-desc {
+      font-size: 16px;
+      color: var(--muted);
+      max-width: 520px;
+      margin-bottom: 30px;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s;
+      cursor: pointer;
+      border: 1px solid transparent;
+    }
+
+    .btn-primary {
+      background: var(--text);
+      color: var(--bg);
+    }
+
+    .btn-primary:hover {
+      background: #e5e7eb;
+      transform: translateY(-1px);
+    }
+
+    .btn-ghost {
+      background: var(--surface);
+      color: var(--text);
+      border-color: var(--border);
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--border-hover);
+      background: var(--surface-2);
+      transform: translateY(-1px);
+    }
+
+    .hero-photo-wrap {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      aspect-ratio: 17 / 20;
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.7);
+    }
+
+    .hero-photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Sections */
+    section {
+      padding: 72px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      margin-bottom: 36px;
+      flex-wrap: wrap;
+    }
+
+    .section-kicker {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    h2 {
+      font-size: clamp(28px, 4vw, 38px);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    /* Discography */
+    .release-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .release-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+
+    .release-card:hover {
+      border-color: var(--border-hover);
+      transform: translateY(-2px);
+    }
+
+    .release-type {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+    }
+
+    .release-title {
+      font-size: 20px;
+      font-weight: 700;
+      margin: 6px 0 4px;
+    }
+
+    .release-meta {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .release-links {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .chip-link {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text);
+      text-decoration: none;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--pill);
+      border: 1px solid var(--border);
+      transition: border-color 0.2s;
+    }
+
+    .chip-link:hover {
+      border-color: var(--border-hover);
+    }
+
+    /* Biography */
+    .bio-grid {
+      display: grid;
+      grid-template-columns: 0.8fr 1.2fr;
+      gap: 44px;
+      align-items: start;
+    }
+
+    .bio-photo {
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      aspect-ratio: 39 / 50;
+    }
+
+    .bio-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .bio-text p {
+      color: #d1d5db;
+      font-size: 16px;
+      margin-bottom: 18px;
+    }
+
+    .facts-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    .fact-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+
+    .fact-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .fact-value {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    /* Press */
+    .press-layout {
+      display: grid;
+      grid-template-columns: 0.75fr 1.25fr;
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .press-photo {
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      min-height: 280px;
+    }
+
+    .press-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .press-list {
+      display: grid;
+      gap: 12px;
+    }
+
+    .press-item {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+      text-decoration: none;
+      color: var(--text);
+      transition: border-color 0.2s, transform 0.15s;
+    }
+
+    .press-item:hover {
+      border-color: var(--border-hover);
+      transform: translateX(3px);
+    }
+
+    .press-outlet {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .press-title {
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 1.4;
+    }
+
+    /* Links & Contact */
+    .directory-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .dir-card {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 20px;
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 500;
+      transition: border-color 0.2s, transform 0.15s;
+    }
+
+    .dir-card:hover {
+      border-color: var(--border-hover);
+      transform: translateY(-1px);
+    }
+
+    .dir-meta {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .contact-box {
+      background: linear-gradient(135deg, var(--surface) 0%, var(--surface-2) 100%);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 24px;
+    }
+
+    .contact-box h3 {
+      font-size: 24px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .contact-box p {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    footer {
+      padding: 36px 0 48px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    /* Responsive */
+    @media (max-width: 860px) {
+      .hero-grid,
+      .bio-grid,
+      .press-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .release-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .nav-links a {
+        display: none;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .release-grid,
+      .directory-grid,
+      .facts-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-box {
+        padding: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="container nav-inner">
+      <a href="#" class="brand">Toinart</a>
+      <div class="nav-links">
+        <a href="#music" data-i18n="navMusic">Музыка</a>
+        <a href="#bio" data-i18n="navBio">Биография</a>
+        <a href="#press" data-i18n="navPress">Пресса</a>
+        <a href="#contact" data-i18n="navContact">Контакты</a>
+        <div class="lang-switch" aria-label="Language switcher">
+          <button class="lang-btn active" id="btn-ru" onclick="setLang('ru')">RU</button>
+          <button class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">
+          <span class="dot"></span>
+          <span data-i18n="heroBadge">Астана · Номинант ICONIC AWARDS 2026 (AI Artist of the Year)</span>
+        </div>
+        <h1>Toinart</h1>
+        <p class="hero-role" data-i18n="heroRole">Дмитрий Пак — Музыкант, ИИ-продюсер и визуальный креатор</p>
+        <p class="hero-desc" data-i18n="heroDesc">
+          Независимый артист на стыке альтернативного попа, электроники и генеративных технологий. Автор глобального вирусного тренда в TikTok, собравшего миллионы просмотров без лейблов и бюджетов.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://open.spotify.com/artist/2B1324M9tEvtYCWJmhdVB6" target="_blank" rel="noopener">Spotify</a>
+          <a class="btn btn-ghost" href="https://music.apple.com/us/artist/toinart/1743501784" target="_blank" rel="noopener">Apple Music</a>
+          <a class="btn btn-ghost" href="https://www.youtube.com/channel/UC0scmAPQNmuyyqUcNSrdXGw" target="_blank" rel="noopener">YouTube</a>
+          <a class="btn btn-ghost" href="mailto:toinart@mail.ru" data-i18n="heroContact">Связаться</a>
+        </div>
+      </div>
+
+      <div class="hero-photo-wrap">
+        <img src="hero.jpg" alt="Toinart — Дмитрий Пак, музыкант и ИИ-продюсер">
+      </div>
+    </div>
+  </header>
+
+  <section id="music">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker" data-i18n="musicKicker">Дискография</div>
+          <h2 data-i18n="musicTitle">Избранные релизы</h2>
+        </div>
+        <a class="chip-link" href="https://open.spotify.com/artist/2B1324M9tEvtYCWJmhdVB6" target="_blank" rel="noopener" data-i18n="allReleases">Все треки в Spotify →</a>
+      </div>
+
+      <div class="release-grid">
+        <div class="release-card">
+          <div>
+            <div class="release-type">Album · 2026</div>
+            <div class="release-title">STAY</div>
+            <div class="release-meta" data-i18n="stayMeta">7 треков · CANDY, CROWN, DREAM, STARDUST</div>
+          </div>
+          <div class="release-links">
+            <a class="chip-link" href="https://open.spotify.com/artist/2B1324M9tEvtYCWJmhdVB6" target="_blank" rel="noopener">Spotify</a>
+            <a class="chip-link" href="https://music.apple.com/us/album/stay/6789375847" target="_blank" rel="noopener">Apple Music</a>
+          </div>
+        </div>
+
+        <div class="release-card">
+          <div>
+            <div class="release-type">EP · 2026</div>
+            <div class="release-title">Exit Strategy</div>
+            <div class="release-meta" data-i18n="epMeta">Alternative Pop / Electronic</div>
+          </div>
+          <div class="release-links">
+            <a class="chip-link" href="https://open.spotify.com/artist/2B1324M9tEvtYCWJmhdVB6" target="_blank" rel="noopener">Spotify</a>
+            <a class="chip-link" href="https://music.apple.com/us/artist/toinart/1743501784" target="_blank" rel="noopener">Apple Music</a>
+          </div>
+        </div>
+
+        <div class="release-card">
+          <div>
+            <div class="release-type">Single · 2026</div>
+            <div class="release-title">My Bro</div>
+            <div class="release-meta" data-i18n="singleMeta">Релиз 2026 года</div>
+          </div>
+          <div class="release-links">
+            <a class="chip-link" href="https://open.spotify.com/artist/2B1324M9tEvtYCWJmhdVB6" target="_blank" rel="noopener">Spotify</a>
+            <a class="chip-link" href="https://music.yandex.kz/artist/22106780" target="_blank" rel="noopener">Яндекс Музыка</a>
+          </div>
+        </div>
+
+        <div class="release-card">
+          <div>
+            <div class="release-type">Single · 2026</div>
+            <div class="release-title">Velvet Ceiling</div>
+            <div class="release-meta">Alternative Pop</div>
+          </div>
+          <div class="release-links">
+            <a class="chip-link" href="https://open.spotify.com/artist/2B1324M9tEvtYCWJmhdVB6" target="_blank" rel="noopener">Spotify</a>
+            <a class="chip-link" href="https://music.apple.com/us/artist/toinart/1743501784" target="_blank" rel="noopener">Apple Music</a>
+          </div>
+        </div>
+
+        <div class="release-card">
+          <div>
+            <div class="release-type">Single · 2026</div>
+            <div class="release-title">Glass Horizon</div>
+            <div class="release-meta">Electronic / Indie Pop</div>
+          </div>
+          <div class="release-links">
+            <a class="chip-link" href="https://open.spotify.com/artist/2B1324M9tEvtYCWJmhdVB6" target="_blank" rel="noopener">Spotify</a>
+            <a class="chip-link" href="https://music.apple.com/us/artist/toinart/1743501784" target="_blank" rel="noopener">Apple Music</a>
+          </div>
+        </div>
+
+        <div class="release-card">
+          <div>
+            <div class="release-type">Debut Single · 2025</div>
+            <div class="release-title">Dbl</div>
+            <div class="release-meta" data-i18n="dblMeta">Дебютный сингл на стримингах</div>
+          </div>
+          <div class="release-links">
+            <a class="chip-link" href="https://open.spotify.com/artist/2B1324M9tEvtYCWJmhdVB6" target="_blank" rel="noopener">Spotify</a>
+            <a class="chip-link" href="https://music.apple.com/us/artist/toinart/1743501784" target="_blank" rel="noopener">Apple Music</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="bio">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker" data-i18n="bioKicker">История и подход</div>
+          <h2 data-i18n="bioTitle">Биография</h2>
+        </div>
+      </div>
+
+      <div class="bio-grid">
+        <div class="bio-photo">
+          <img src="about.jpg" alt="Дмитрий Пак (Toinart) — студийный портрет">
+        </div>
+
+        <div class="bio-text">
+          <p data-i18n="bioP1">
+            <strong>Toinart</strong> (настоящее имя — <strong>Дмитрий Пак</strong>, род. 28 декабря 2003 года в Ташкенте) — независимый музыкант, автор песен, ИИ-продюсер и визуальный креатор, живущий и работающий в Астане, Казахстан.
+          </p>
+          <p data-i18n="bioP2">
+            В своём творчестве он сочетает альтернативный поп, инди-поп и электронную музыку с инструментами генеративного искусственного интеллекта — используя ИИ как технического ассистента для звуковых текстур и аранжировок при полном авторском контроле над смыслом, драматургией и финальным продакшеном.
+          </p>
+          <p data-i18n="bioP3">
+            Летом 2026 года Toinart получил международную известность, запустив в TikTok вирусный визуальный тренд под ремикс «Ocean Eyes» Билли Айлиш. Ролики набрали миллионы просмотров в Европе, Азии и Северной Америке — без участия лейблов, продюсерских центров и рекламных бюджетов.
+          </p>
+
+          <div class="facts-grid">
+            <div class="fact-box">
+              <div class="fact-label" data-i18n="factNameLbl">Полное имя</div>
+              <div class="fact-value" data-i18n="factNameVal">Дмитрий Пак (Dmitriy Pak)</div>
+            </div>
+            <div class="fact-box">
+              <div class="fact-label" data-i18n="factLocLbl">Локация</div>
+              <div class="fact-value" data-i18n="factLocVal">Астана, Казахстан</div>
+            </div>
+            <div class="fact-box">
+              <div class="fact-label" data-i18n="factBornLbl">Дата и место рождения</div>
+              <div class="fact-value" data-i18n="factBornVal">28.12.2003 · Ташкент</div>
+            </div>
+            <div class="fact-box">
+              <div class="fact-label" data-i18n="factGenreLbl">Жанры</div>
+              <div class="fact-value">Alternative Pop · Electronic</div>
+            </div>
+            <div class="fact-box" style="grid-column: 1 / -1;">
+              <div class="fact-label" data-i18n="factAwardLbl">Награды и номинации</div>
+              <div class="fact-value" data-i18n="factAwardVal">ICONIC AWARDS 2026 — Номинант «AI Артист года»</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="press">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker" data-i18n="pressKicker">Медиа и публикации</div>
+          <h2 data-i18n="pressTitle">Пресса о Toinart</h2>
+        </div>
+      </div>
+
+      <div class="press-layout">
+        <div class="press-photo">
+          <img src="press.jpg" alt="Toinart — пресс-фото">
+        </div>
+
+        <div class="press-list">
+          <a class="press-item" href="https://theiconicawards.com/award/53" target="_blank" rel="noopener" style="border-color: rgba(255,255,255,0.28);">
+            <div class="press-outlet">ICONIC AWARDS 2026 · Номинация</div>
+            <div class="press-title" data-i18n="awardCardTitle">Номинант премии ICONIC AWARDS 2026 в категории «AI Артист года» (Казахстан) →</div>
+          </a>
+
+          <a class="press-item" href="https://astanaplus.kz/tpost/0vd2dbmfe1-algoritmi-srabotali-sami-astaninets-dmit" target="_blank" rel="noopener">
+            <div class="press-outlet">AstanaPlus.kz · 29.06.2026 · Интервью</div>
+            <div class="press-title">«Алгоритмы сработали сами»: астанинец Дмитрий Пак (Toinart) набрал миллионы просмотров в TikTok без лейбла и бюджета →</div>
+          </a>
+
+          <a class="press-item" href="https://finratings.kz/news/15878-kak-tiktok-prevrashchaet-artistov-v-samostoiatelnye-media-keis-toinart-iz-astany/" target="_blank" rel="noopener">
+            <div class="press-outlet">Finratings.kz · 03.08.2026 · Аналитика</div>
+            <div class="press-title">Как TikTok превращает артистов в самостоятельные медиа: кейс Toinart из Астаны →</div>
+          </a>
+
+          <a class="press-item" href="https://tumba.kz/novosti-kazahstana/49-%D0%BD%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8-%D0%BA%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD%D0%B0/75613-dmitriipaktoinartotomzamenitiichelovekavmyzukeikreative.html" target="_blank" rel="noopener">
+            <div class="press-outlet">Tumba.kz · 04.08.2026 · Комментарий</div>
+            <div class="press-title">Дмитрий Пак (Toinart) о том, заменит ли ИИ человека в музыке и креативе →</div>
+          </a>
+
+          <a class="press-item" href="https://ulysmedia.kz/news/40629-chempionat-mira-po-boksu-asylkhan-kosherbai-vzial-serebro/" target="_blank" rel="noopener">
+            <div class="press-outlet">Ulysmedia.kz · 26.06.2026 · Публикация</div>
+            <div class="press-title">Toinart: как музыкант из Казахстана создал мировой тренд в TikTok и меняет индустрию с помощью ИИ →</div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="links">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker" data-i18n="linksKicker">Верифицированные площадки</div>
+          <h2 data-i18n="linksTitle">Стриминги, соцсети и базы знаний</h2>
+        </div>
+      </div>
+
+      <div class="directory-grid">
+        <a class="dir-card" href="https://open.spotify.com/artist/2B1324M9tEvtYCWJmhdVB6" target="_blank" rel="noopener">
+          <span>Spotify</span>
+          <span class="dir-meta">Artist Profile →</span>
+        </a>
+        <a class="dir-card" href="https://music.apple.com/us/artist/toinart/1743501784" target="_blank" rel="noopener">
+          <span>Apple Music</span>
+          <span class="dir-meta">Artist Profile →</span>
+        </a>
+        <a class="dir-card" href="https://www.youtube.com/channel/UC0scmAPQNmuyyqUcNSrdXGw" target="_blank" rel="noopener">
+          <span>YouTube (Official Artist Channel)</span>
+          <span class="dir-meta">@toinart →</span>
+        </a>
+        <a class="dir-card" href="https://music.yandex.kz/artist/22106780" target="_blank" rel="noopener">
+          <span>Яндекс Музыка</span>
+          <span class="dir-meta">Слушать →</span>
+        </a>
+        <a class="dir-card" href="https://www.instagram.com/toinartt/" target="_blank" rel="noopener">
+          <span>Instagram</span>
+          <span class="dir-meta">@toinartt →</span>
+        </a>
+        <a class="dir-card" href="https://www.tiktok.com/@toinart",
+          "https://theiconicawards.com/award/53" target="_blank" rel="noopener">
+          <span>TikTok</span>
+          <span class="dir-meta">@toinart →</span>
+        </a>
+        <a class="dir-card" href="https://www.wikidata.org/wiki/Q142423702" target="_blank" rel="noopener">
+          <span>Wikidata</span>
+          <span class="dir-meta">Q142423702 →</span>
+        </a>
+        <a class="dir-card" href="https://musicbrainz.org/artist/ab9bd219-7d43-440e-b947-238aa17d647e" target="_blank" rel="noopener">
+          <span>MusicBrainz</span>
+          <span class="dir-meta">Artist Database →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" style="border-bottom: none;">
+    <div class="container">
+      <div class="contact-box">
+        <div>
+          <h3 data-i18n="contactTitle">Букинг, коллаборации и пресса</h3>
+          <p data-i18n="contactDesc">По вопросам коммерческих проектов, рекламы, интервью и музыкального продакшена:</p>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="mailto:toinart@mail.ru">toinart@mail.ru</a>
+          <button class="btn btn-ghost" id="copy-email" onclick="copyEmail()" data-i18n="copyBtn">Скопировать почту</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      © 2026 Toinart (Dmitriy Pak) · Astana, Kazakhstan
+    </div>
+  </footer>
+
+  <script>
+    const i18n = {
+      ru: {
+        navMusic: "Музыка",
+        navBio: "Биография",
+        navPress: "Пресса",
+        navContact: "Контакты",
+        heroBadge: "Астана · Номинант ICONIC AWARDS 2026 (AI Artist of the Year)",
+        factAwardLbl: "Награды и номинации",
+        factAwardVal: "ICONIC AWARDS 2026 — Номинант «AI Артист года»",
+        awardCardTitle: "Номинант премии ICONIC AWARDS 2026 в категории «AI Артист года» (Казахстан) →",
+        heroRole: "Дмитрий Пак — Музыкант, ИИ-продюсер и визуальный креатор",
+        heroDesc: "Независимый артист на стыке альтернативного попа, электроники и генеративных технологий. Автор глобального вирусного тренда в TikTok, собравшего миллионы просмотров без лейблов и бюджетов.",
+        heroContact: "Связаться",
+        musicKicker: "Дискография",
+        musicTitle: "Избранные релизы",
+        allReleases: "Все треки в Spotify →",
+        stayMeta: "7 треков · CANDY, CROWN, DREAM, STARDUST",
+        epMeta: "Альтернативный поп / Электроника",
+        singleMeta: "Релиз 2026 года",
+        dblMeta: "Дебютный сингл на стримингах",
+        bioKicker: "История и подход",
+        bioTitle: "Биография",
+        bioP1: "<strong>Toinart</strong> (настоящее имя — <strong>Дмитрий Пак</strong>, род. 28 декабря 2003 года в Ташкенте) — независимый музыкант, автор песен, ИИ-продюсер и визуальный креатор, живущий и работающий в Астане, Казахстан.",
+        bioP2: "В своём творчестве он сочетает альтернативный поп, инди-поп и электронную музыку с инструментами генеративного искусственного интеллекта — используя ИИ как технического ассистента для звуковых текстур и аранжировок при полном авторском контроле над смыслом, драматургией и финальным продакшеном.",
+        bioP3: "Летом 2026 года Toinart получил международную известность, запустив в TikTok вирусный визуальный тренд под ремикс «Ocean Eyes» Билли Айлиш. Ролики набрали миллионы просмотров в Европе, Азии и Северной Америке — без участия лейблов, продюсерских центров и рекламных бюджетов.",
+        factNameLbl: "Полное имя",
+        factNameVal: "Дмитрий Пак (Dmitriy Pak)",
+        factLocLbl: "Локация",
+        factLocVal: "Астана, Казахстан",
+        factBornLbl: "Дата и место рождения",
+        factBornVal: "28.12.2003 · Ташкент",
+        factGenreLbl: "Жанры",
+        pressKicker: "Медиа и публикации",
+        pressTitle: "Пресса о Toinart",
+        linksKicker: "Верифицированные площадки",
+        linksTitle: "Стриминги, соцсети и базы знаний",
+        contactTitle: "Букинг, коллаборации и пресса",
+        contactDesc: "По вопросам коммерческих проектов, рекламы, интервью и музыкального продакшена:",
+        copyBtn: "Скопировать почту",
+        copiedBtn: "Скопировано!"
+      },
+      en: {
+        navMusic: "Music",
+        navBio: "Biography",
+        navPress: "Press",
+        navContact: "Contact",
+        heroBadge: "Astana · ICONIC AWARDS 2026 Nominee (AI Artist of the Year)",
+        factAwardLbl: "Awards & Nominations",
+        factAwardVal: "ICONIC AWARDS 2026 — AI Artist of the Year Nominee",
+        awardCardTitle: "ICONIC AWARDS 2026 Nominee — AI Artist of the Year (Kazakhstan) →",
+        heroRole: "Dmitriy Pak — Musician, AI Music Producer & Visual Creator",
+        heroDesc: "Independent artist blending alternative pop, electronic music, and generative AI workflows. Creator of an international TikTok visual trend reaching millions of views without a label or marketing budget.",
+        heroContact: "Contact",
+        musicKicker: "Discography",
+        musicTitle: "Selected Releases",
+        allReleases: "Listen on Spotify →",
+        stayMeta: "7 tracks · CANDY, CROWN, DREAM, STARDUST",
+        epMeta: "Alternative Pop / Electronic",
+        singleMeta: "2026 Single Release",
+        dblMeta: "Debut streaming single",
+        bioKicker: "Story & Approach",
+        bioTitle: "Biography",
+        bioP1: "<strong>Toinart</strong> (born <strong>Dmitriy Pak</strong>, December 28, 2003 in Tashkent) is a Kazakhstan-based independent musician, songwriter, AI music producer, and visual creator living in Astana.",
+        bioP2: "His work merges alternative pop, indie pop, and electronic production with generative AI tools — treating AI as a technical assistant for sound textures and arrangement while keeping full human control over songwriting, meaning, and final mixing.",
+        bioP3: "In summer 2026, Toinart gained international recognition after launching a viral TikTok trend set to Billie Eilish's \"Ocean Eyes,\" amassing millions of organic views across Europe, Asia, and North America without record label backing.",
+        factNameLbl: "Full Name",
+        factNameVal: "Dmitriy Pak",
+        factLocLbl: "Based in",
+        factLocVal: "Astana, Kazakhstan",
+        factBornLbl: "Born",
+        factBornVal: "Dec 28, 2003 · Tashkent",
+        factGenreLbl: "Genres",
+        pressKicker: "Media Coverage",
+        pressTitle: "Press & Interviews",
+        linksKicker: "Verified Platforms",
+        linksTitle: "Streaming, Socials & Knowledge Bases",
+        contactTitle: "Booking, Press & Collaborations",
+        contactDesc: "For commercial inquiries, press interviews, collaborations, and production:",
+        copyBtn: "Copy Email",
+        copiedBtn: "Copied!"
+      }
+    };
+
+    let currentLang = "ru";
+
+    function setLang(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang;
+      document.getElementById("btn-ru").classList.toggle("active", lang === "ru");
+      document.getElementById("btn-en").classList.toggle("active", lang === "en");
+
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const key = el.getAttribute("data-i18n");
+        if (i18n[lang][key]) {
+          el.innerHTML = i18n[lang][key];
+        }
+      });
+    }
+
+    function copyEmail() {
+      navigator.clipboard.writeText("toinart@mail.ru").then(() => {
+        const btn = document.getElementById("copy-email");
+        btn.textContent = i18n[currentLang].copiedBtn;
+        setTimeout(() => {
+          btn.textContent = i18n[currentLang].copyBtn;
+        }, 2000);
+      });
+    }
+  </script>
+</body>
+</html>
