@@ -1,9 +1,83 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://toinart.kz/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://toinart.kz/og-cover.jpg</image:loc>
+      <image:title>Toinart (Дмитрий Пак) — официальный сайт артиста</image:title>
+      <image:caption>Toinart — музыкант, блогер и ИИ-продюсер из Астаны</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://toinart.kz/hero-cutout.png</image:loc>
+      <image:title>Toinart (Дмитрий Пак) — официальный портрет</image:title>
+      <image:caption>Toinart (Dmitriy Pak) — студийный портрет</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://toinart.kz/hero.jpg</image:loc>
+      <image:title>Toinart — студийный портрет</image:title>
+      <image:caption>Официальное промо-фото артиста Toinart (Дмитрий Пак)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://toinart.kz/about.jpg</image:loc>
+      <image:title>Toinart (Dmitriy Pak) — артистический портрет</image:title>
+      <image:caption>Дмитрий Пак (Toinart) — номинант ICONIC AWARDS 2026</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://toinart.kz/press.jpg</image:loc>
+      <image:title>Toinart — официальный портрет для СМИ</image:title>
+      <image:caption>Пресс-фото Toinart (Дмитрий Пак) для публикаций и интервью</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://toinart.kz/bio.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://toinart.kz/music.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://toinart.kz/cover-stay.jpg</image:loc>
+      <image:title>Toinart — STAY (Album 2026) обложка</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://toinart.kz/cover-exit.jpg</image:loc>
+      <image:title>Toinart — Exit Strategy (EP 2026) обложка</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://toinart.kz/cover-scream.jpg</image:loc>
+      <image:title>Toinart — Silent Scream обложка</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://toinart.kz/cover-tictac.jpg</image:loc>
+      <image:title>Toinart — Tic Tac! обложка</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://toinart.kz/cover-only.jpg</image:loc>
+      <image:title>Toinart — My Only One обложка</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://toinart.kz/cover-glass.jpg</image:loc>
+      <image:title>Toinart — Glass Horizon обложка</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://toinart.kz/gallery.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://toinart.kz/blog.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
 </urlset>
